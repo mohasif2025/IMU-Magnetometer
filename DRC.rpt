@@ -1,0 +1,197 @@
+** Drc report for IMU+Magnetometer.kicad_pcb **
+** Created on 2026-08-27T17:13:04-0400 **
+
+** Found 37 DRC violations **
+[shorting_items]: Items shorting two nets (nets Net-(J1-GND) and )
+    Local override; error
+    @(169.4600 mm, 99.0000 mm): Track [Net-(J1-GND)] on F.Cu, length 3.1750 mm
+    @(162.0000 mm, 96.0000 mm): Rectangle [<no net>] on F.Cu
+[shorting_items]: Items shorting two nets (nets  and Net-(J1-GND))
+    Local override; error
+    @(162.0000 mm, 96.0000 mm): Rectangle [<no net>] on F.Cu
+    @(169.4600 mm, 95.8250 mm): Via [Net-(J1-GND)] on F.Cu - B.Cu
+[shorting_items]: Items shorting two nets (nets Net-(J1-+3V3) and Net-(J1-GND))
+    Local override; error
+    @(169.0000 mm, 104.1750 mm): Track [Net-(J1-+3V3)] on F.Cu, length 1.9765 mm
+    @(168.9100 mm, 104.0000 mm): Pad 1 [Net-(J1-GND)] of C1 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(169.0000 mm, 116.0000 mm): Pad 1 [/SPI_SCLK] of U2 on F.Cu
+    @(169.0000 mm, 116.5000 mm): Pad 2 [unconnected-(U2-NC-Pad2)] of U2 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(169.0000 mm, 116.0000 mm): Pad 1 [/SPI_SCLK] of U2 on F.Cu
+    @(169.5125 mm, 115.9875 mm): Pad 12 [unconnected-(U2-NC-Pad12)] of U2 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(169.0000 mm, 116.5000 mm): Pad 2 [unconnected-(U2-NC-Pad2)] of U2 on F.Cu
+    @(169.0000 mm, 117.0000 mm): Pad 3 [/MAG_CS] of U2 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(169.0000 mm, 117.0000 mm): Pad 3 [/MAG_CS] of U2 on F.Cu
+    @(169.0000 mm, 117.5000 mm): Pad 4 [/SPI_MOSI] of U2 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(169.0000 mm, 117.5000 mm): Pad 4 [/SPI_MOSI] of U2 on F.Cu
+    @(169.5125 mm, 117.5125 mm): Pad 5 [Net-(U2-C1)] of U2 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(169.5125 mm, 117.5125 mm): Pad 5 [Net-(U2-C1)] of U2 on F.Cu
+    @(170.0125 mm, 117.5125 mm): Pad 6 [/GND] of U2 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(170.0125 mm, 117.5125 mm): Pad 6 [/GND] of U2 on F.Cu
+    @(170.5250 mm, 117.5000 mm): Pad 7 [/MAG_DRDY] of U2 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(170.5250 mm, 117.5000 mm): Pad 7 [/MAG_DRDY] of U2 on F.Cu
+    @(170.5250 mm, 117.0000 mm): Pad 8 [/GND] of U2 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(170.5250 mm, 117.0000 mm): Pad 8 [/GND] of U2 on F.Cu
+    @(170.5250 mm, 116.5000 mm): Pad 9 [Net-(J1-+3V3)] of U2 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(170.5250 mm, 116.0000 mm): Pad 10 [Net-(J1-+3V3)] of U2 on F.Cu
+    @(170.0125 mm, 115.9875 mm): Pad 11 [unconnected-(U2-NC-Pad11)] of U2 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(170.0125 mm, 115.9875 mm): Pad 11 [unconnected-(U2-NC-Pad11)] of U2 on F.Cu
+    @(169.5125 mm, 115.9875 mm): Pad 12 [unconnected-(U2-NC-Pad12)] of U2 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: netclass 'Default'; error
+    @(186.0800 mm, 127.0000 mm): PTH pad 1 [/+3V3] of J2
+    @(162.0000 mm, 96.0000 mm): Rectangle [<no net>] on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(171.3375 mm, 108.3375 mm): Pad 1 [/SPI_MISO] of U1 on F.Cu
+    @(171.3375 mm, 108.8375 mm): Pad 2 [Net-(J1-+3V3)] of U1 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1750 mm)
+    Rule: netclass 'Default'; error
+    @(171.3375 mm, 108.3375 mm): Pad 1 [/SPI_MISO] of U1 on F.Cu
+    @(172.0000 mm, 108.1750 mm): Pad 14 [/SPI_MOSI] of U1 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(171.3375 mm, 109.3375 mm): Pad 3 [Net-(J1-+3V3)] of U1 on F.Cu
+    @(171.3375 mm, 109.8375 mm): Pad 4 [/IMU_INT1] of U1 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1750 mm)
+    Rule: netclass 'Default'; error
+    @(171.3375 mm, 109.8375 mm): Pad 4 [/IMU_INT1] of U1 on F.Cu
+    @(172.0000 mm, 110.0000 mm): Pad 5 [Net-(J1-+3V3)] of U1 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(172.0000 mm, 110.0000 mm): Pad 5 [Net-(J1-+3V3)] of U1 on F.Cu
+    @(172.5000 mm, 110.0000 mm): Pad 6 [/GND] of U1 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1750 mm)
+    Rule: netclass 'Default'; error
+    @(173.0000 mm, 110.0000 mm): Pad 7 [/GND] of U1 on F.Cu
+    @(173.6625 mm, 109.8375 mm): Pad 8 [Net-(J1-+3V3)] of U1 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(173.6625 mm, 109.8375 mm): Pad 8 [Net-(J1-+3V3)] of U1 on F.Cu
+    @(173.6625 mm, 109.3375 mm): Pad 9 [/IMU_INT2] of U1 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(173.6625 mm, 109.3375 mm): Pad 9 [/IMU_INT2] of U1 on F.Cu
+    @(173.6625 mm, 108.8375 mm): Pad 10 [unconnected-(U1-OCS_AUX-Pad10)] of U1 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(173.6625 mm, 108.8375 mm): Pad 10 [unconnected-(U1-OCS_AUX-Pad10)] of U1 on F.Cu
+    @(173.6625 mm, 108.3375 mm): Pad 11 [unconnected-(U1-SDO_AUX-Pad11)] of U1 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1750 mm)
+    Rule: netclass 'Default'; error
+    @(173.6625 mm, 108.3375 mm): Pad 11 [unconnected-(U1-SDO_AUX-Pad11)] of U1 on F.Cu
+    @(173.0000 mm, 108.1750 mm): Pad 12 [/IMU_CS] of U1 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(173.0000 mm, 108.1750 mm): Pad 12 [/IMU_CS] of U1 on F.Cu
+    @(172.5000 mm, 108.1750 mm): Pad 13 [/SPI_SCLK] of U1 on F.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(172.5000 mm, 108.1750 mm): Pad 13 [/SPI_SCLK] of U1 on F.Cu
+    @(172.0000 mm, 108.1750 mm): Pad 14 [/SPI_MOSI] of U1 on F.Cu
+[invalid_outline]: Board has malformed outline (no edges found on Edge.Cuts layer)
+    Local override; error
+    @(0.0000 mm, 0.0000 mm): PCB
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(169.0000 mm, 104.1750 mm): Track [Net-(J1-+3V3)] on F.Cu, length 1.9765 mm
+    @(168.9100 mm, 104.0000 mm): Pad 1 [Net-(J1-GND)] of C1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(162.0000 mm, 96.0000 mm): Rectangle [<no net>] on F.Cu
+    @(186.0800 mm, 127.0000 mm): PTH pad 1 [/+3V3] of J2
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(167.0000 mm, 119.0000 mm): Via [Net-(J1-GND)] on F.Cu - B.Cu
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(169.4600 mm, 95.8250 mm): Track [Net-(J1-GND)] on B.Cu, length 1.0000 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(181.0000 mm, 100.0000 mm): Track [Net-(J1-GND)] on B.Cu, length 1.0000 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(178.0000 mm, 115.0000 mm): Track [Net-(J1-GND)] on B.Cu, length 1.0000 mm
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(166.0000 mm, 128.8500 mm): Reference field of REF**
+    @(184.8100 mm, 128.3800 mm): Segment of J2 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(184.0000 mm, 128.8500 mm): Reference field of REF**
+    @(184.8100 mm, 128.3800 mm): Segment of J2 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(184.0000 mm, 128.8500 mm): Reference field of REF**
+    @(184.8100 mm, 125.6200 mm): Segment of J2 on F.Silkscreen
+
+** Found 11 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(170.5250 mm, 117.0000 mm): Track [/GND] on F.Cu, length 0.6365 mm
+    @(170.0125 mm, 117.5125 mm): Track [/GND] on F.Cu, length 1.4750 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(172.0000 mm, 102.4600 mm): Track [Net-(J1-+3V3)] on F.Cu, length 2.1779 mm
+    @(169.0000 mm, 104.1750 mm): Track [Net-(J1-+3V3)] on F.Cu, length 1.9765 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(169.4329 mm, 113.0000 mm): Track [Net-(J1-+3V3)] on F.Cu, length 1.5671 mm
+    @(171.5250 mm, 115.0000 mm): Track [Net-(J1-+3V3)] on F.Cu, length 1.4142 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(171.3375 mm, 108.8375 mm): Pad 2 [Net-(J1-+3V3)] of U1 on F.Cu
+    @(171.3375 mm, 109.3375 mm): Pad 3 [Net-(J1-+3V3)] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(171.3375 mm, 109.3375 mm): Pad 3 [Net-(J1-+3V3)] of U1 on F.Cu
+    @(172.0000 mm, 110.9990 mm): Track [Net-(J1-+3V3)] on F.Cu, length 0.9990 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(172.0000 mm, 110.9990 mm): Track [Net-(J1-+3V3)] on F.Cu, length 0.9990 mm
+    @(173.6625 mm, 109.8375 mm): Pad 8 [Net-(J1-+3V3)] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(167.0000 mm, 119.8499 mm): Track [Net-(J1-GND)] on F.Cu, length 0.8499 mm
+    @(164.7500 mm, 117.0000 mm): Pad 1 [Net-(J1-GND)] of C3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(168.9100 mm, 104.0000 mm): Pad 1 [Net-(J1-GND)] of C1 on F.Cu
+    @(169.4600 mm, 99.0000 mm): Track [Net-(J1-GND)] on F.Cu, length 3.1750 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(175.7750 mm, 116.0000 mm): Track [Net-(J1-GND)] on F.Cu, length 1.2250 mm
+    @(168.9750 mm, 121.0000 mm): Pad 2 [Net-(J1-GND)] of C5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(177.4600 mm, 104.0000 mm): Pad 1 [Net-(J1-GND)] of C2 on F.Cu
+    @(168.9100 mm, 104.0000 mm): Pad 1 [Net-(J1-GND)] of C1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(177.4600 mm, 104.0000 mm): Pad 1 [Net-(J1-GND)] of C2 on F.Cu
+    @(178.0000 mm, 115.0000 mm): Track [Net-(J1-GND)] on B.Cu, length 1.0000 mm
+
+** Found 0 Footprint errors **
+
+** End of Report **
